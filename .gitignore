@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+node_modules/
+dist/
+target/
+vendor/
+.env
+*.zip
+bundle/
